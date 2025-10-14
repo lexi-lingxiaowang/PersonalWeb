@@ -1,117 +1,193 @@
-
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lingxiao's Teaching</title>
+  <link rel="shortcut icon" type="image/png" href="favicon.png">
 
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-158655064-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-158655064-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-158655064-1');
+  </script>
 
-  gtag('config', 'UA-158655064-1');
-</script>
+  <!-- Bootstrap -->
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="shortcut icon" type="image/png" href="favicon.png">
+  <style>
+    :root {
+      --tamu-maroon: #500000;
+      --text-dark: #333333;
+      --bg-light: #fafafa;
+    }
 
-<title>Lingxiao's Teaching</title>
+    body {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      font-family: 'Lato', sans-serif;
+      line-height: 1.7;
+      margin-top: 70px;
+    }
 
-<!-- Bootstrap -->
-<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+    h1, h2, h3 {
+      font-family: Georgia, serif;
+      color: var(--tamu-maroon);
+    }
 
+    a {
+      color: var(--tamu-maroon);
+    }
+    a:hover {
+      color: #7a0000;
+      text-decoration: none;
+    }
 
+    .navbar {
+      background-color: var(--tamu-maroon);
+      border: none;
+    }
+    .navbar .navbar-brand,
+    .navbar .navbar-nav > li > a {
+      color: #ffffff !important;
+      font-family: Georgia, serif;
+      font-size: 16px;
+    }
+    .navbar .navbar-nav > .active > a {
+      background-color: #3b0000 !important;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    .teaching-section {
+      margin-bottom: 30px;
+    }
+
+    .fun-quote {
+      font-style: italic;
+      color: #7a0000;
+      border-left: 4px solid var(--tamu-maroon);
+      padding-left: 10px;
+      margin-top: 20px;
+    }
+
+    .stories img {
+      border-radius: 8px;
+      border: 2px solid #ddd;
+      margin-top: 20px;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    #footer {
+      background-color: var(--tamu-maroon);
+      color: #ffffff;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+    #footer a {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+    #footer .footer-links {
+      margin-top: 10px;
+    }
+    #footer .footer-links a {
+      margin: 0 10px;
+    }
+  </style>
 </head>
-  <body>
-    <nav class="navbar navbar-light bg-success navbar-fixed-top" role="navigation">
-      <!-- Brand and toggle get grouped for better mobile display -->
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbarCollapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="index.html"><font face="Georgia" size="4px" color="green">Lingxiao Wang</a></font>
-        </div>
-        <div class="collapse navbar-collapse" id="navbarCollapse">
-          <ul class="nav navbar-nav">
-            <li class="active">
-              <a href="index.html"><font face="Georgia" size="4px" color="green">Home</a></font>
-            </li>
-            <li>
-              <a href="research.html"><font face="Georgia" size="4px" color="green">Research</a></font>
-            </li>
-            <li>
-              <a href="teaching.html"><font face="Georgia" size="4px" color="green">Teaching</a></font>
-            </li>
-            <li>
-              <a href="chinese.html"><font face="Georgia" size="4px" color="green">中文</a></font>
-            </li>
-            <li>
-              <a href="wang_cv.pdf" target="_blank"><font face="Georgia" size="4px" color="green">CV</a></font>
-            </li>
 
-          </ul>
-        </div>
+<body>
+  <nav class="navbar navbar-fixed-top" role="navigation">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbarCollapse">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar" style="background-color: #ffffff;"></span>
+          <span class="icon-bar" style="background-color: #ffffff;"></span>
+          <span class="icon-bar" style="background-color: #ffffff;"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">Lingxiao Wang</a>
       </div>
-    </nav>
-    <div class="container">
-      <div class="row">
-          <section id="content" class="body">
-            <h1 style="margin-top: 2cm" class="entry-title">Teaching Experience</h1>
-            <div class="entry-content">
-
- 
-
-<h3><font face="Georgia">Independent Instructor</h3></p>
-
-  <font face="Georgia" size = "4px"> <b>-University of Kentucky: </b> ECO 391  Business and Economics Statistics (Spring 2019)</p>
-  <b>-University of Kentucky: </b> AEC 351  Introduction to Analysis with Business Software (Spring 2019)</p>
-
- 
-
-<h3>Teaching Assistant</h3></p>
-
-<p > <b>-University of Wisconsin-Madision: </b> AAE 373 Globalization, Development and Poverty (For Prof. Thomas Rutherford, Fall 2021)</p>
-<p >  <b>-University of Kentucky: </b>AEC 445G Introduction to Resource and Environmental Economics (For Dr. Jack Schieffer Fall 2018)</p></font></font>
-
-<!-- Teaching Philosophy -->
-
-  <div class="container">
-    <div class="row">
-        <section id="content" class="body">
-          <h1 class="entry-title">Teaching Philosophy</h1>
-
-          <font face="Georgia" size = "4px"><p> <i>“Tell me and I forget. Show me and I may remember. Involve me and I understand.” – Xunzi</i></p>
-            <p align="justify">The quoted teaching idea was created by a Chinese Confucian, but it was in the U.S. that I understood this old proverb, which enlightened my teaching philosophy: to involve my students into the learning environment, where students are attracted, connected, supported, and guided. My teaching philosophy is further explained with four stories: 1) Kitchen Sink, 2) Horse Racing, 3) Tree Planting and 4) Mushroom Hunting. Click <a href="wang_TeachingPhilosophy.pdf" target="_blank">here</a> for the stories.</p>
-
-
-
-    
-    <div class="container">
-        <div class="row">
-         <div class="col-sm-12">
-          <p><img src="Fourstories.png" width="1100" height="187"></p>
-        </div></div></div> 
-      <p>&nbsp;</p>
-
-
-</div></div></div> 
-
-<div id="footer">
-  &copy; lingxiao-wang.com | Designed by Lingxiao Wang with Template Reference to <a href="https://www.xiaozhouding.com" target="_blank">Xiaozhou Ding</a> 
-  </div>
-<!------------------------------->  
-            </div>
-          </section>
-        </div>
-        <script src="http://code.jquery.com/jquery.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="nav navbar-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li class="active"><a href="teaching.html">Teaching</a></li>
+          <li><a href="chinese.html">中文</a></li>
+          <li><a href="wang_cv.pdf" target="_blank">CV</a></li>
+        </ul>
       </div>
     </div>
-  </body>
+  </nav>
+
+  <div class="container content">
+    <section class="teaching-section">
+      <h1>Teaching Experience</h1>
+
+      <p><strong>Independent Instructor</strong><br>
+        University of Kentucky  
+        <ul>
+          <li>ECO 391: Business and Economics Statistics (Spring 2019)</li>
+          <li>AEC 351: Introduction to Analysis with Business Software (Spring 2019)</li>
+        </ul>
+      </p>
+
+      <p><strong>Teaching Assistant</strong><br>
+        University of Wisconsin–Madison  
+        <ul>
+          <li>AAE 373: Globalization, Development, and Poverty (Fall 2021, for Prof. Thomas Rutherford)</li>
+        </ul>
+
+        University of Kentucky  
+        <ul>
+          <li>AEC 445G: Introduction to Resource and Environmental Economics (Fall 2018, for Dr. Jack Schieffer)</li>
+        </ul>
+      </p>
+    </section>
+
+    <section class="teaching-section">
+      <h1>Teaching Philosophy</h1>
+      <p class="fun-quote">“Tell me and I forget. Show me and I may remember. Involve me and I understand.” – Xunzi</p>
+
+      <p>Although I do not teach frequently, I deeply enjoy creating a learning atmosphere where students are curious, engaged, and supported.  
+      My teaching philosophy is inspired by four simple but memorable metaphors — the <b>Kitchen Sink</b>, <b>Horse Racing</b>, <b>Tree Planting</b>, and <b>Mushroom Hunting</b>.  
+      Together, they remind me that effective teaching is both structured and spontaneous, rigorous and human.</p>
+
+      <p>Click <a href="wang_TeachingPhilosophy.pdf" target="_blank">here</a> to read the full stories.</p>
+
+      <div class="stories text-center">
+        <img src="Fourstories.png" alt="Four Stories of Teaching Philosophy">
+      </div>
+    </section>
+  </div>
+
+  <footer id="footer">
+    <div class="container text-center">
+      <div>© 2025 Lingxiao Wang | Department of Agricultural Economics, Texas A&M University</div>
+      <div class="footer-links">
+        <a href="mailto:lingxiao.wang@tamu.edu">lingxiao.wang@tamu.edu</a>
+        |
+        <a href="https://scholar.google.com/citations?user=k52nF98AAAAJ&hl=en" target="_blank">
+          <img src="A_flat,_two-dimensional_digital_illustration_featu.png" alt="Scholar Icon" style="height:20px;vertical-align:middle;">
+          Google Scholar
+        </a>
+        |
+        <a href="wang_cv.pdf" target="_blank">CV</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+</body>
 </html>
